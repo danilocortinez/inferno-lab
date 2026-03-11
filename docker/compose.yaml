@@ -1,6 +1,8 @@
 services:
   inferno:
     image: infernocommunity/inferno-core
+    image: infernocommunity/client-fhir-testing:latest
+    container_name: inferno
     ports:
       - "4567:4567"
     healthcheck:
